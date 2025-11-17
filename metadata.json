@@ -1,0 +1,5 @@
+{
+  "name": "Link Hub",
+  "description": "An application to manage and organize your application links with custom icons, all stored locally in your browser.",
+  "requestFramePermissions": []
+}
